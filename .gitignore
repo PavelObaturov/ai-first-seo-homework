@@ -1,0 +1,12 @@
+.env
+config.env
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+data/cache/
+tmp/
+qa/
+

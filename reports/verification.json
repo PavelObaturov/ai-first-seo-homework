@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-11-27T09:15:31.644150+00:00",
+  "url": "https://vorota-vam.ru/otkat/",
+  "http_status": 200,
+  "browser": "Chrome 158.0.8127.88",
+  "wait_seconds": 2.0,
+  "scrolls": 3,
+  "snapshots": [
+    {
+      "file": "http.html",
+      "bytes": 536946,
+      "sha256": "9f821f8d1ec3ad4d61649001a5258207732e80284878179a2e75945ffe2c1743",
+      "title": "Откатные ворота под ключ в Москве | Купить откатные ворота.",
+      "h1": [
+        "Откатные ворота"
+      ],
+      "product_microdata_nodes": 12
+    },
+    {
+      "file": "before_scroll.html",
+      "bytes": 601775,
+      "sha256": "dcb51d168a3721a7fdd3047f3cd9f4bd6c43fb2738ab08022e3b536b8661c5c3",
+      "title": "Откатные ворота под ключ в Москве | Купить откатные ворота.",
+      "h1": [
+        "Откатные ворота"
+      ],
+      "product_microdata_nodes": 12
+    },
+    {
+      "file": "after_scroll.html",
+      "bytes": 608509,
+      "sha256": "677f0b03ca6594378fdd30ac56b793b8f6f3545cb49a1b361f58dcfc7732bf1f",
+      "title": "Откатные ворота под ключ в Москве | Купить откатные ворота.",
+      "h1": [
+        "Откатные ворота"
+      ],
+      "product_microdata_nodes": 12
+    }
+  ]
+}
