@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-07T06:47:08.888141+00:00",
+  "dataset_kind": "test_fixture",
+  "mode": "offline_saved_sources",
+  "network_requests": 0,
+  "target_domain": "vorota-vam.ru",
+  "page_url": "https://vorota-vam.ru/otkat/",
+  "sources": {
+    "serp_json": "D:\\seo-agency\\data\\pos_extended\\2026-12-07\\fixture_combined_source.json",
+    "page_json": "D:\\seo-agency\\data\\text-analysis\\vorota-vam.ru\\2026-11-23\\ngrams_strict.json"
+  },
+  "limitations": [
+    "Fixture data is synthetic and is not a live ranking measurement.",
+    "Frequency is a count in the saved sample, not search demand or a required keyword density.",
+    "Missing means absent from the saved page n-gram report, not a writing recommendation by itself."
+  ],
+  "summary": {
+    "engines": [
+      "google",
+      "yandex"
+    ],
+    "snippets": 12,
+    "titles_terms": 12,
+    "provider_highlights": 2,
+    "dictionary_rows": 28,
+    "comparison_terms": 6,
+    "missing_terms": 3
+  },
+  "highlights": [
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота",
+      "highlight": "ворота",
+      "freq": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота под ключ",
+      "highlight": "ворота",
+      "freq": 3
+    }
+  ],
+  "titles": [
+    {
+      "engine": "google",
+      "cluster": "откатные ворота",
+      "source": "title",
+      "phrase": "откатный",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота",
+      "source": "title",
+      "phrase": "откатный ворота",
+      "n": 2,
+      "top_frequency": 3
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота",
+      "source": "title",
+      "phrase": "ворота",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота под ключ",
+      "source": "title",
+      "phrase": "откатный",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота под ключ",
+      "source": "title",
+      "phrase": "откатный ворота",
+      "n": 2,
+      "top_frequency": 3
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота под ключ",
+      "source": "title",
+      "phrase": "ворота",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота",
+      "source": "title",
+      "phrase": "откатный",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота",
+      "source": "title",
+      "phrase": "откатный ворота",
+      "n": 2,
+      "top_frequency": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота",
+      "source": "title",
+      "phrase": "ворота",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота под ключ",
+      "source": "title",
+      "phrase": "откатный",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота под ключ",
+      "source": "title",
+      "phrase": "откатный ворота",
+      "n": 2,
+      "top_frequency": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота под ключ",
+      "source": "title",
+      "phrase": "ворота",
+      "n": 1,
+      "top_frequency": 3
+    }
+  ],
+  "snippet_dictionary": [
+    {
+      "engine": "google",
+      "cluster": "откатные ворота",
+      "source": "snippet",
+      "phrase": "откатные",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота",
+      "source": "snippet",
+      "phrase": "откатные ворота",
+      "n": 2,
+      "top_frequency": 3
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота",
+      "source": "snippet",
+      "phrase": "ворота",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота",
+      "source": "snippet",
+      "phrase": "установкой",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота под ключ",
+      "source": "snippet",
+      "phrase": "откатные",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота под ключ",
+      "source": "snippet",
+      "phrase": "откатные ворота",
+      "n": 2,
+      "top_frequency": 3
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота под ключ",
+      "source": "snippet",
+      "phrase": "ворота",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота под ключ",
+      "source": "snippet",
+      "phrase": "установкой",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота",
+      "source": "snippet",
+      "phrase": "откатные",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота",
+      "source": "snippet",
+      "phrase": "откатные ворота",
+      "n": 2,
+      "top_frequency": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота",
+      "source": "snippet",
+      "phrase": "ворота",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота",
+      "source": "snippet",
+      "phrase": "установкой",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота под ключ",
+      "source": "snippet",
+      "phrase": "откатные",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота под ключ",
+      "source": "snippet",
+      "phrase": "откатные ворота",
+      "n": 2,
+      "top_frequency": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота под ключ",
+      "source": "snippet",
+      "phrase": "ворота",
+      "n": 1,
+      "top_frequency": 3
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота под ключ",
+      "source": "snippet",
+      "phrase": "установкой",
+      "n": 1,
+      "top_frequency": 3
+    }
+  ],
+  "snippets": [
+    {
+      "engine": "google",
+      "cluster": "откатные ворота",
+      "keyword": "откатные ворота",
+      "pos": 1,
+      "domain": "example.com",
+      "url": "https://example.com/0",
+      "title": "Откатные ворота",
+      "snippet": "Откатные ворота с установкой",
+      "highlights": "",
+      "highlight_origin": "not_observed",
+      "derived_query_matches": [
+        "Откатные ворота Откатные ворота"
+      ]
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота",
+      "keyword": "откатные ворота",
+      "pos": 2,
+      "domain": "example.org",
+      "url": "https://example.org/0",
+      "title": "Откатные ворота",
+      "snippet": "Откатные ворота с установкой",
+      "highlights": "",
+      "highlight_origin": "not_observed",
+      "derived_query_matches": [
+        "Откатные ворота Откатные ворота"
+      ]
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота",
+      "keyword": "откатные ворота",
+      "pos": 3,
+      "domain": "example.net",
+      "url": "https://example.net/0",
+      "title": "Откатные ворота",
+      "snippet": "Откатные ворота с установкой",
+      "highlights": "",
+      "highlight_origin": "not_observed",
+      "derived_query_matches": [
+        "Откатные ворота Откатные ворота"
+      ]
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота под ключ",
+      "keyword": "откатные ворота под ключ",
+      "pos": 1,
+      "domain": "example.com",
+      "url": "https://example.com/1",
+      "title": "Откатные ворота",
+      "snippet": "Откатные ворота с установкой",
+      "highlights": "",
+      "highlight_origin": "not_observed",
+      "derived_query_matches": [
+        "Откатные ворота Откатные ворота"
+      ]
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота под ключ",
+      "keyword": "откатные ворота под ключ",
+      "pos": 2,
+      "domain": "example.org",
+      "url": "https://example.org/1",
+      "title": "Откатные ворота",
+      "snippet": "Откатные ворота с установкой",
+      "highlights": "",
+      "highlight_origin": "not_observed",
+      "derived_query_matches": [
+        "Откатные ворота Откатные ворота"
+      ]
+    },
+    {
+      "engine": "google",
+      "cluster": "откатные ворота под ключ",
+      "keyword": "откатные ворота под ключ",
+      "pos": 3,
+      "domain": "example.net",
+      "url": "https://example.net/1",
+      "title": "Откатные ворота",
+      "snippet": "Откатные ворота с установкой",
+      "highlights": "",
+      "highlight_origin": "not_observed",
+      "derived_query_matches": [
+        "Откатные ворота Откатные ворота"
+      ]
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота",
+      "keyword": "откатные ворота",
+      "pos": 1,
+      "domain": "example.com",
+      "url": "https://example.com/a",
+      "title": "Откатные ворота",
+      "snippet": "Откатные ворота с установкой",
+      "highlights": "ворота",
+      "highlight_origin": "provider_markup",
+      "derived_query_matches": []
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота",
+      "keyword": "откатные ворота",
+      "pos": 2,
+      "domain": "example.org",
+      "url": "https://example.org/b",
+      "title": "Откатные ворота",
+      "snippet": "Откатные ворота с установкой",
+      "highlights": "ворота",
+      "highlight_origin": "provider_markup",
+      "derived_query_matches": []
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота",
+      "keyword": "откатные ворота",
+      "pos": 3,
+      "domain": "example.net",
+      "url": "https://example.net/c",
+      "title": "Откатные ворота",
+      "snippet": "Откатные ворота с установкой",
+      "highlights": "ворота",
+      "highlight_origin": "provider_markup",
+      "derived_query_matches": []
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота под ключ",
+      "keyword": "откатные ворота под ключ",
+      "pos": 1,
+      "domain": "example.com",
+      "url": "https://example.com/a",
+      "title": "Откатные ворота",
+      "snippet": "Откатные ворота с установкой",
+      "highlights": "ворота",
+      "highlight_origin": "provider_markup",
+      "derived_query_matches": []
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота под ключ",
+      "keyword": "откатные ворота под ключ",
+      "pos": 2,
+      "domain": "example.org",
+      "url": "https://example.org/b",
+      "title": "Откатные ворота",
+      "snippet": "Откатные ворота с установкой",
+      "highlights": "ворота",
+      "highlight_origin": "provider_markup",
+      "derived_query_matches": []
+    },
+    {
+      "engine": "yandex",
+      "cluster": "откатные ворота под ключ",
+      "keyword": "откатные ворота под ключ",
+      "pos": 3,
+      "domain": "example.net",
+      "url": "https://example.net/c",
+      "title": "Откатные ворота",
+      "snippet": "Откатные ворота с установкой",
+      "highlights": "ворота",
+      "highlight_origin": "provider_markup",
+      "derived_query_matches": []
+    }
+  ],
+  "page_comparison": [
+    {
+      "phrase": "откатные",
+      "engines": "google, yandex",
+      "sources": "snippet",
+      "clusters": "откатные ворота | откатные ворота под ключ",
+      "top_frequency": 12,
+      "page_frequency": 0,
+      "status": "missing"
+    },
+    {
+      "phrase": "откатные ворота",
+      "engines": "google, yandex",
+      "sources": "snippet",
+      "clusters": "откатные ворота | откатные ворота под ключ",
+      "top_frequency": 12,
+      "page_frequency": 0,
+      "status": "missing"
+    },
+    {
+      "phrase": "установкой",
+      "engines": "google, yandex",
+      "sources": "snippet",
+      "clusters": "откатные ворота | откатные ворота под ключ",
+      "top_frequency": 12,
+      "page_frequency": 0,
+      "status": "missing"
+    },
+    {
+      "phrase": "ворота",
+      "engines": "google, yandex",
+      "sources": "snippet, title",
+      "clusters": "откатные ворота | откатные ворота под ключ",
+      "top_frequency": 24,
+      "page_frequency": 102,
+      "status": "present"
+    },
+    {
+      "phrase": "откатный",
+      "engines": "google, yandex",
+      "sources": "title",
+      "clusters": "откатные ворота | откатные ворота под ключ",
+      "top_frequency": 12,
+      "page_frequency": 47,
+      "status": "present"
+    },
+    {
+      "phrase": "откатный ворота",
+      "engines": "google, yandex",
+      "sources": "title",
+      "clusters": "откатные ворота | откатные ворота под ключ",
+      "top_frequency": 12,
+      "page_frequency": 43,
+      "status": "present"
+    }
+  ]
+}

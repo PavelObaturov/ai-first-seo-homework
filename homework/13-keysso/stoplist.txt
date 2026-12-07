@@ -1,0 +1,101 @@
+# Стоп-лист «монстров» для scout — только УНИВЕРСАЛЬНЫЕ гиганты:
+# маркетплейсы, сервисы Яндекса/Google, соцсети/видео, энциклопедии.
+# Нишевых агрегаторов и ритейлеров тут НЕТ — они видны в листе «Кандидаты»,
+# добавляй их точечно под конкретный проект, если мешают.
+# Домен на строку. Матч: точное имя или поддомен (ru.wikipedia.org → wikipedia.org).
+
+# маркетплейсы
+ozon.ru
+wildberries.ru
+aliexpress.ru
+aliexpress.com
+market.yandex.ru
+megamarket.ru
+sbermegamarket.ru
+
+# сервисы яндекса / google
+yandex.ru
+ya.ru
+dzen.ru
+google.com
+google.ru
+
+# соцсети / видео
+vk.com
+ok.ru
+youtube.com
+rutube.ru
+t.me
+pinterest.ru
+pinterest.com
+
+# энциклопедии / универсальные платформы
+wikipedia.org
+avito.ru
+2gis.ru
+
+# генералисты: DIY-ритейл, агрегаторы услуг, справочники, порталы/форумы
+# (шум в строительных/ремонтных нишах — вытесняют профильных подрядчиков)
+lemanapro.ru
+leroymerlin.ru
+vseinstrumenti.ru
+petrovich.ru
+profi.ru
+youdo.com
+# СМИ (статейный трафик по любой теме)
+kp.ru
+aif.ru
+lenta.ru
+ria.ru
+rg.ru
+rbc.ru
+ivd.ru
+forumhouse.ru
+m-strana.ru
+santehnika-online.ru
+
+# магазины красок / производители ЛКМ / пиломатериалы / дачный контент
+# (не подрядчики — для анализа услуг по покраске это не конкуренты)
+mirkrasok.ru
+kraski.ru
+eskaro.ru
+лесобаза.рф
+dachamaster.ru
+
+# кипр/зарубеж — аренда и доски объявлений (не агентства)
+airbnb.ru
+bazaraki.com
+
+# федеральные ТК-гиганты и сборные грузы (azbuka-pereezda.ru) — конкурируют за
+# «переезд/перевозка по России», но это не мувинговые компании
+dellin.ru
+cdek.ru
+pecom.ru
+vozovoz.ru
+baikalsr.ru
+jde.ru
+pochta.ru
+boxberry.ru
+# не-межгородные мувинги/карго (ниша клиента — только переезды между городами)
+gruzovichkof.ru
+праймкарго.рф
+gazelkin.ru
+datrans.ru
+vezetvsem.ru
+dpd.ru
+# сам клиент: региональные поддомены не должны попадать в конкуренты
+azbuka-pereezda.ru
+
+# аренда авто ОАЭ (aiwa.rent) — агрегаторы бронирования, каршеринг, доски, тревел-порталы
+# (не прямые конкуренты люксового проката)
+booking.com
+rentalcars.com
+discovercars.com
+localrent.com
+oneclickdrive.com
+drive.yango.com
+dubizzle.com
+auto.ru
+tourister.ru
+livemaster.ru  # маркетплейс хендмейда, добавлен 2026-07-29 (пресейл nika-arts.ru)
+kwork.ru  # биржа услуг, добавлен 2026-07-29 (пресейл nika-arts.ru)
