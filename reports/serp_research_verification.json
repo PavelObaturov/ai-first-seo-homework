@@ -1,0 +1,57 @@
+{
+  "assignment": "11-serp-research",
+  "target_url": "https://vorota-vam.ru/otkat/",
+  "report_created_at": "2026-12-11T07:17:19.375124+00:00",
+  "query_core": {
+    "selected": 50,
+    "ranking_source": "Yandex Webmaster impressions",
+    "gsc": {
+      "mode": "saved exact-page export",
+      "period": "2026-10-24/2026-11-20",
+      "reason_not_live": "OAuth refresh token returned invalid_grant"
+    },
+    "yandex_webmaster": {
+      "mode": "live exact-page API read",
+      "observed_period": "2026-11-25/2026-12-08",
+      "rows": 500
+    }
+  },
+  "serp_collection": {
+    "provider": "XMLRiver",
+    "dataset_kind": "saved_provider_response",
+    "queries_per_engine": 50,
+    "engines": ["google", "yandex"],
+    "successful_responses": 100,
+    "failed_responses": 0,
+    "requested_depth": 10,
+    "google_organic_rows": 426,
+    "yandex_organic_rows": 529,
+    "own_domain_rows_excluded_from_aggregates": {"google": 0, "yandex": 21},
+    "xmlriver_balance_before": 82.4,
+    "xmlriver_balance_after": 79.9,
+    "actual_cost": 2.5
+  },
+  "page_snapshot": {
+    "captured_at": "2026-11-23T07:58:07.096552+00:00",
+    "sha256": "0c83664e463927cf13e7af9ca7a1495356a51a6bba852ace762248249bba9636",
+    "fresh_fetch_claimed": false
+  },
+  "scores": {
+    "google": {"A": 85.0, "B": 18.065385, "C": null, "C_possible_range": [25.0, 50.0]},
+    "yandex": {"A": 100.0, "B": 35.815385, "C": null, "C_possible_range": [25.0, 50.0]}
+  },
+  "workbook": {
+    "sheets": 13,
+    "formula_error_scan": "passed",
+    "style_check": "passed",
+    "worksheet_order_check": "passed",
+    "visual_reviewed_sheets": 13,
+    "sha256": "70bf87ac747de262044ae39e4c40667e94a0c3ba2d5e7921fb174de8cd4d3b6e"
+  },
+  "tests": {"count": 58, "result": "passed"},
+  "limitations": [
+    "The Google special-features sheet is empty because the saved XMLRiver responses contained no parsed PAA, related-search, or knowledge-graph blocks.",
+    "Category C remains a range where competitor HTML or observed PAA data is required.",
+    "No website edits were performed, so this is the baseline live-TOP run; an improvement run requires approved page changes and a later repeat measurement."
+  ]
+}
