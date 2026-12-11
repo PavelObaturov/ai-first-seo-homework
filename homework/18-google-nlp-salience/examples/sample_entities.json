@@ -1,0 +1,178 @@
+{
+  "api_version": "v1",
+  "language": "ru",
+  "encoding_type": "UTF32",
+  "entities_count": 9,
+  "entities": [
+    {
+      "name": "Google",
+      "type": "ORGANIZATION",
+      "metadata": {
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Google",
+        "mid": "/m/045c7b"
+      },
+      "salience": 0.22504489123821259,
+      "mentions": [
+        {
+          "text": {
+            "content": "Google",
+            "begin_offset": 9
+          },
+          "type": "PROPER",
+          "sentiment": null
+        },
+        {
+          "text": {
+            "content": "Google",
+            "begin_offset": 56
+          },
+          "type": "PROPER",
+          "sentiment": null
+        }
+      ],
+      "sentiment": null
+    },
+    {
+      "name": "Москве",
+      "type": "LOCATION",
+      "metadata": {
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Moscow",
+        "mid": "/m/04swd"
+      },
+      "salience": 0.15422815084457397,
+      "mentions": [
+        {
+          "text": {
+            "content": "Москве",
+            "begin_offset": 37
+          },
+          "type": "PROPER",
+          "sentiment": null
+        }
+      ],
+      "sentiment": null
+    },
+    {
+      "name": "Компания",
+      "type": "ORGANIZATION",
+      "metadata": {},
+      "salience": 0.14608320593833923,
+      "mentions": [
+        {
+          "text": {
+            "content": "Компания",
+            "begin_offset": 0
+          },
+          "type": "COMMON",
+          "sentiment": null
+        }
+      ],
+      "sentiment": null
+    },
+    {
+      "name": "офис",
+      "type": "LOCATION",
+      "metadata": {},
+      "salience": 0.12190935015678406,
+      "mentions": [
+        {
+          "text": {
+            "content": "офис",
+            "begin_offset": 30
+          },
+          "type": "COMMON",
+          "sentiment": null
+        }
+      ],
+      "sentiment": null
+    },
+    {
+      "name": "интеллекта",
+      "type": "OTHER",
+      "metadata": {},
+      "salience": 0.05857614427804947,
+      "mentions": [
+        {
+          "text": {
+            "content": "интеллекта",
+            "begin_offset": 100
+          },
+          "type": "COMMON",
+          "sentiment": null
+        }
+      ],
+      "sentiment": null
+    },
+    {
+      "name": "сервисы",
+      "type": "OTHER",
+      "metadata": {},
+      "salience": 0.057796213775873184,
+      "mentions": [
+        {
+          "text": {
+            "content": "сервисы",
+            "begin_offset": 77
+          },
+          "type": "COMMON",
+          "sentiment": null
+        }
+      ],
+      "sentiment": null
+    },
+    {
+      "name": "России",
+      "type": "LOCATION",
+      "metadata": {
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Russia",
+        "mid": "/m/06bnz"
+      },
+      "salience": 0.05702544003725052,
+      "mentions": [
+        {
+          "text": {
+            "content": "России",
+            "begin_offset": 131
+          },
+          "type": "PROPER",
+          "sentiment": null
+        }
+      ],
+      "sentiment": null
+    },
+    {
+      "name": "пользователей",
+      "type": "PERSON",
+      "metadata": {},
+      "salience": 0.052588872611522675,
+      "mentions": [
+        {
+          "text": {
+            "content": "пользователей",
+            "begin_offset": 115
+          },
+          "type": "COMMON",
+          "sentiment": null
+        }
+      ],
+      "sentiment": null
+    },
+    {
+      "name": "Сотрудники",
+      "type": "PERSON",
+      "metadata": {},
+      "salience": 0.04587668180465698,
+      "mentions": [
+        {
+          "text": {
+            "content": "Сотрудники",
+            "begin_offset": 45
+          },
+          "type": "COMMON",
+          "sentiment": null
+        }
+      ],
+      "sentiment": null
+    }
+  ]
+}

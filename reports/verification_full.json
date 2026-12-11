@@ -1,0 +1,28 @@
+{
+  "verified_at": "2026-12-11",
+  "module": 2,
+  "canonical_skills_expected": 18,
+  "canonical_skills_present": 18,
+  "completion_percent": 100,
+  "test_files": 25,
+  "tests_run": 274,
+  "tests_passed": 274,
+  "tests_failed": 0,
+  "new_skills": {
+    "14-gdrive": 12,
+    "15-wordkeeper": 12,
+    "16-wordstat": 12,
+    "17-ahrefs-free": 14,
+    "18-google-nlp-salience": 12
+  },
+  "new_skills_tests_total": 62,
+  "live_external_operations": {
+    "14-gdrive": "not run: separate token and explicit apply required",
+    "15-wordkeeper": "not run: account, tariff, token and explicit execute required",
+    "16-wordstat": "not run: API settings, budget and explicit execute required",
+    "17-ahrefs-free": "not run: API key, budget and explicit execute required",
+    "18-google-nlp-salience": "not run: service account, document approval, budget and explicit execute required"
+  },
+  "secrets_committed": false,
+  "synthetic_prototype_counted": false
+}

@@ -1,0 +1,12 @@
+.env
+credentials.json
+.venv/
+__pycache__/
+*.py[cod]
+
+# результаты прогонов: тексты страниц и ответы API
+*_entities.json
+*.txt
+!requirements.txt
+!examples/*
+data/
