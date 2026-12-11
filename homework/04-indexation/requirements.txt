@@ -1,0 +1,9 @@
+requests
+pandas
+openpyxl
+python-dotenv
+tqdm
+# для режима «свой сайт» (Google Search Console URL Inspection):
+google-api-python-client
+google-auth
+google-auth-oauthlib

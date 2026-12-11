@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+openpyxl
+python-dotenv
+pymorphy3
+google-api-python-client
+google-auth
+google-auth-oauthlib

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "course_skills_total": 18,
+  "canonical_skills_submitted": 13,
+  "submitted_percent": 72.22,
+  "canonical_range": "01-13",
+  "extra_prototype_counted": false,
+  "added_skills": {
+    "01-positions": {"tests": 13, "live_api": false},
+    "02-webmaster": {"tests": 18, "live_readonly": true},
+    "03-gsc": {"tests": 19, "live_readonly": true},
+    "04-indexation": {"tests": 15, "live_readonly": true},
+    "05-metrica": {"tests": 12, "live_readonly": true},
+    "06-ga4": {"tests": 15, "live_readonly": true},
+    "10-text-analysis": {"tests": 7, "saved_html": true}
+  },
+  "added_tests_total": 99,
+  "added_tests_passed": 99,
+  "secrets_copied": false,
+  "xlsx_sensitive_pattern_hits": 0
+}
